@@ -2,7 +2,14 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-}li{
+}
+.container{
+    max-width: 1140px;
+    width: 100%;
+    padding: 0 15px;
+    margin: 0 auto;
+}
+li{
     list-style: none;
 }
 a{
@@ -23,4 +30,18 @@ a{
     justify-content: center;
     gap: 30px;
     color: white;
+}
+.header__section-title{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 40px;
+    font-weight: 500;
+    margin-bottom: 80px;
+    padding-top: 80px;
+    text-align: center;
+}
+.header__section-text{
+    font-family: sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    text-align: center;
 }
